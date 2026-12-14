@@ -8,7 +8,6 @@ payload:
   - DOMAIN-SUFFIX,moremania.su
   - DOMAIN-SUFFIX,moremania.info
   - DOMAIN-SUFFIX,more-mania.com
-  - DOMAIN,mobile.more-mania.com
 
   # DDX Fitness
   - DOMAIN-SUFFIX,ddxfitness.ru
