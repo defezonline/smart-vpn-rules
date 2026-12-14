@@ -5,6 +5,7 @@ payload:
   - DOMAIN-SUFFIX,twinby.com
 
   # Moremania
+  - DOMAIN-SUFFIX,moremania.su
   - DOMAIN-SUFFIX,moremania.info
 
   # DDX Fitness
