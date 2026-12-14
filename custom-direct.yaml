@@ -1,4 +1,11 @@
+
 payload:
   # Twinby
   - DOMAIN-SUFFIX,twinby.ru
   - DOMAIN-SUFFIX,twinby.com
+
+  # Moremania
+  - DOMAIN-SUFFIX,moremania.info
+
+  # DDX Fitness
+  - DOMAIN-SUFFIX,ddxfitness.ru
